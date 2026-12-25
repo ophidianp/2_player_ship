@@ -18,7 +18,7 @@ VS Code or any other code editor with a python extension installed
 
 # how to run
 
-when you download the code using the green button, unzip, then open VS Code (or any other code editor), and then open the folder with the unzipped files
+when you download the code in releases, unzip, then open VS Code (or any other code editor), and then open the folder with the unzipped files
 
 then you click the run button in VS Code (or any other code editor) and it should open as long as you have the other pre reqs installed
 
